@@ -1,0 +1,15 @@
+# Exclude all build artifacts
+/target/
+**/.DS_Store
+*.lock
+
+# Cargo files
+/Cargo.lock
+**/Cargo.lock
+
+# Rust
+**/*.rs.bk
+
+# IDE
+.idea
+.netris
