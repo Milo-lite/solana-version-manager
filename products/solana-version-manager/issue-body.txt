@@ -1,0 +1,19 @@
+### Problem
+Inconsistent Solana CLI versions across projects cause build failures and environment conflicts.
+
+### Solution
+[Sola](https://github.com/Milo-lite/solana-version-manager) will automate version management like Node.js's nvm.
+
+### MVP Scope (v0.1.0)
+1. `Sola.yaml` parsing for version spec
+2. CLI switching via `sola use`
+3. Project auto-detection
+4. Anza compatibility
+
+### Implementation Plan
+- [View full plan](/docs/plan.md)
+- [See folder structure](/README.md#project-structure)
+
+### Open Questions
+1. Should we support version pinning for unstable builds?
+2. What UX for version conflicts (interactive vs auto-resolution)?
