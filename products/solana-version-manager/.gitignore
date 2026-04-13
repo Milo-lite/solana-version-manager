@@ -1,10 +1,10 @@
-# Exclude all build artifacts
-/target/
+# Exclude test binaries and cargo artifacts
+/target/ 
 **/.DS_Store
 *.lock
 
 # Cargo files
-/Cargo.lock
+Cargo.lock
 **/Cargo.lock
 
 # Rust
